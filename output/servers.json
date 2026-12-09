@@ -2,49 +2,13 @@
   {
     "rank": 1,
     "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#shadowsocks-1959019486",
-    "ping": 99.8,
+    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.143.66.146:19999#Channel",
+    "ping": 39.1,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1685.0,
-    "endpoint": "38.64.138.135:19999",
-    "ip": "38.64.138.135"
-  },
-  {
-    "rank": 2,
-    "protocol": "VLESS",
-    "uri": "vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?host=d3ovxdam53bl8f.cloudfront.net&path=%2Fpro&security=none&type=ws#vless-2101295722",
-    "ping": 1015.4,
-    "real_successes": 3,
-    "real_attempts": 3,
-    "real_success_rate": 1.0,
-    "score": 1500.0,
-    "endpoint": "aisplay.ais.co.th:80",
-    "ip": "aisplay.ais.co.th"
-  },
-  {
-    "rank": 3,
-    "protocol": "VLESS",
-    "uri": "vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?host=d3ovxdam53bl8f.cloudfront.net&path=%2Fpro&security=none&sni=aisplay.ais.co.th&type=ws#vless-2103360178",
-    "ping": 1016.5,
-    "real_successes": 3,
-    "real_attempts": 3,
-    "real_success_rate": 1.0,
-    "score": 1500.0,
-    "endpoint": "aisplay.ais.co.th:80",
-    "ip": "aisplay.ais.co.th"
-  },
-  {
-    "rank": 4,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://2e52995e-daf9-55cf-8040-117616f60ef5@8.6.112.0:443?security=tls&sni=pl1.v2less.site&type=ws&host=pl1.v2less.site&path=/vless#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1",
-    "ping": 1187.9,
-    "real_successes": 3,
-    "real_attempts": 3,
-    "real_success_rate": 1.0,
-    "score": 1420.0,
-    "endpoint": "8.6.112.0:443",
-    "ip": "8.6.112.0"
+    "score": 1725.0,
+    "endpoint": "38.143.66.146:19999",
+    "ip": "38.143.66.146"
   }
 ]
