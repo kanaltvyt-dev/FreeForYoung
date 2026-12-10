@@ -1,1 +1,11 @@
-1. score=1725.0 | ping=39.1ms | real=3/3 | protocol=SS | endpoint=38.143.66.146:19999
+1. score=1725.0 | ping=36.2ms | real=3/3 | protocol=SS | endpoint=172.111.38.72:19999
+2. score=1705.0 | ping=77.4ms | real=3/3 | protocol=SS | endpoint=15.204.247.124:2375
+3. score=1660.0 | ping=75.4ms | real=3/3 | protocol=SS | endpoint=15.204.247.124:2375
+4. score=1650.0 | ping=206.6ms | real=3/3 | protocol=VLESS-TLS | endpoint=162.159.129.239:443
+5. score=1636.67 | ping=121.2ms | real=3/3 | protocol=VLESS-TLS | endpoint=45.135.235.255:443
+6. score=1570.0 | ping=179.3ms | real=3/3 | protocol=TROJAN | endpoint=190.93.246.83:443
+7. score=1547.0 | ping=177.6ms | real=3/3 | protocol=TROJAN | endpoint=190.93.246.83:443
+8. score=1530.0 | ping=539.7ms | real=3/3 | protocol=VLESS | endpoint=162.159.140.245:2052
+9. score=1480.0 | ping=1130.2ms | real=3/3 | protocol=VLESS | endpoint=aisplay.ais.co.th:80
+10. score=1455.0 | ping=1246.2ms | real=3/3 | protocol=VLESS | endpoint=188.114.99.137:80
+11. score=1430.0 | ping=573.7ms | real=3/3 | protocol=VLESS | endpoint=162.159.140.245:2052
