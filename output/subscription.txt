@@ -8,5 +8,6 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.197.20:8080?host=free.nadun.store&path=/&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDAxIMK3IDE0NDVtcw==
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMiDCtyAxMzY0bXM=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#shadowsocks-1875023016?serverDescription=RnJlZUZvcllvdW5nIFNTIDAxIMK3IDIybXM=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0112?serverDescription=RnJlZUZvcllvdW5nIFNTIDAyIMK3IDIzbXM=
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.31:8080?host=free.nadun.store&security=none&type=ws#vless-2113276021?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDAzIMK3IDE0ODBtcw==
