@@ -8,6 +8,8 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#shadowsocks-1875023016?serverDescription=RnJlZUZvcllvdW5nIFNTIDAxIMK3IDIybXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0112?serverDescription=RnJlZUZvcllvdW5nIFNTIDAyIMK3IDIzbXM=
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.31:8080?host=free.nadun.store&security=none&type=ws#vless-2113276021?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDAzIMK3IDE0ODBtcw==
+vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?flow=xtls-rprx-vision&fp=random&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=tcp#vless-2074046704?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDEgwrcgNTltcw==
+vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?flow=xtls-rprx-vision&fp=chrome&host=www.cloudflare.com&path=%2F&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=tcp#vless-2108001784?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDIgwrcgNjBtcw==
+vless://9045d71f-4157-4cbd-a129-f7992926f4b6@129.146.138.113:58?security=none&sni=xinxuanx.duckdns.org&type=tcp#vless-2150138480?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDAzIMK3IDQwbXM=
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?alpn=http%2F1.1&fp=firefox&host=dgmhuqm87ko3p.cloudfront.net&path=%2F&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&type=ws#vless-2150223034?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNCDCtyA2ODdtcw==
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#vless-2081093856?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA1IMK3IDEwNTNtcw==
