@@ -8,13 +8,9 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?flow=xtls-rprx-vision&fp=random&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#vless-1853341339?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDEgwrcgNTNtcw==
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#vless-2149463384?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDIgwrcgNTZtcw==
-vless://92bc3b48-60a2-4a2a-8146-9fc471cfe1f5@104.16.117.43:443?host=jkafhkak.jy.edus.lovie.me&path=%2Fpg%2Flzy1258-5675ea7a3f631ef6&security=tls&sni=jkafhkak.jy.edus.lovie.me&type=ws#vless-2152212179?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMyDCtyAxMTBtcw==
-vless://92bc3b48-60a2-4a2a-8146-9fc471cfe1f5@104.16.79.73:443?fp=chrome&host=jkafhkak.jy.edus.lovie.me&path=%2Fpg%2Flzy1258-5675ea7a3f631ef6&security=tls&sni=jkafhkak.jy.edus.lovie.me&type=ws#vless-2152876295?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNCDCtyAxMTJtcw==
-trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#@pass_net?serverDescription=RnJlZUZvcllvdW5nIFRST0pBTiAwNSDCtyA5OW1z
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?alpn=http%2F1.1&fp=qq&host=matrix.phonicsindia.mobi&security=tls&sni=matrix.phonicsindia.mobi&type=ws#vless-2153323359?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNiDCtyAxMjgybXM=
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?alpn=http%2F1.1&host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws#vless-2150167654?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNyDCtyAxMjg0bXM=
-vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?host=d3ovxdam53bl8f.cloudfront.net&path=%2Fpro&security=none&type=ws#vless-2101295722?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA4IMK3IDk5Nm1z
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.17.0.1:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwOSDCtyAxMDM4bXM=
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.24.0.1:443?alpn=http%2F1.1&fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5?serverDescription=RnJlZUZvcllvdW5nIFRMUyAxMCDCtyAxMDg1bXM=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.86.51.18:19999#shadowsocks-1875022945?serverDescription=RnJlZUZvcllvdW5nIFNTIDAxIMK3IDI3bXM=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#shadowsocks-1959020487?serverDescription=RnJlZUZvcllvdW5nIFNTIDAyIMK3IDMwbXM=
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIMTJwQUFKWUw@108.181.133.138:443#shadowsocks-2072360305?serverDescription=RnJlZUZvcllvdW5nIFNTIDAzIMK3IDM3bXM=
+vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.164.248.143:443?fp=firefox&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2159042319?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNCDCtyAyNzRtcw==
+vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.164.248.143:443?host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2159334710?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNSDCtyAyNzBtcw==
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@172.66.0.118:443?fp=chrome&host=senflarelink-node-zg8qg8.pages.dev&path=%2F&security=tls&sni=senflarelink-node-zg8qg8.pages.dev&type=ws#vless-2163351821?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNiDCtyAzNTdtcw==
