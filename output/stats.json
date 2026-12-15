@@ -2,11 +2,11 @@
   "project": "FreeForYoung",
   "version": 7,
   "sources": 5,
-  "raw_nodes": 1313,
-  "valid_unique_nodes": 741,
-  "tcp_candidates": 735,
+  "raw_nodes": 1310,
+  "valid_unique_nodes": 712,
+  "tcp_candidates": 701,
   "real_tested": 120,
-  "real_working": 6,
+  "real_working": 7,
   "published": 6,
   "minimum_real_success": 2,
   "tcp_attempts": 2,
@@ -18,6 +18,6 @@
   "happ_ping_type": "proxy",
   "happ_proxy_ping_mode": "keepalive",
   "happ_check_url": "https://cp.cloudflare.com/generate_204",
-  "generated_at": 1797255984,
-  "duration_seconds": 230.61
+  "generated_at": 1797342767,
+  "duration_seconds": 236.61
 }
