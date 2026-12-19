@@ -3,11 +3,11 @@
   "version": 7,
   "sources": 5,
   "raw_nodes": 1320,
-  "valid_unique_nodes": 569,
-  "tcp_candidates": 567,
+  "valid_unique_nodes": 550,
+  "tcp_candidates": 549,
   "real_tested": 120,
-  "real_working": 26,
-  "published": 26,
+  "real_working": 8,
+  "published": 8,
   "minimum_real_success": 2,
   "tcp_attempts": 2,
   "real_attempts": 3,
@@ -18,6 +18,6 @@
   "happ_ping_type": "proxy",
   "happ_proxy_ping_mode": "keepalive",
   "happ_check_url": "https://cp.cloudflare.com/generate_204",
-  "generated_at": 1797630688,
-  "duration_seconds": 160.37
+  "generated_at": 1797656065,
+  "duration_seconds": 221.41
 }
