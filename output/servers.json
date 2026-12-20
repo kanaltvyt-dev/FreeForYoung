@@ -1,62 +1,62 @@
 [
   {
     "rank": 1,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F",
-    "ping": 762.3,
+    "protocol": "VLESS-REALITY",
+    "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.230.230.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&path=/#🇿🇦",
+    "ping": 46.8,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1550.0,
-    "endpoint": "188.114.97.6:2083",
-    "ip": "188.114.97.6"
+    "score": 1840.0,
+    "endpoint": "185.230.230.16:52014",
+    "ip": "185.230.230.16"
   },
   {
     "rank": 2,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-103",
-    "ping": 763.6,
+    "protocol": "SS",
+    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.103:19999#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8",
+    "ping": 34.3,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1550.0,
-    "endpoint": "188.114.97.6:2083",
-    "ip": "188.114.97.6"
+    "score": 1725.0,
+    "endpoint": "172.111.38.103:19999",
+    "ip": "172.111.38.103"
   },
   {
     "rank": 3,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.98.0:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&sni=abibas.nl.eu.org&fp=chrome#CA",
-    "ping": 764.1,
+    "protocol": "SS",
+    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.114:19999#@Nexus_Panell",
+    "ping": 37.5,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1550.0,
-    "endpoint": "188.114.98.0:443",
-    "ip": "188.114.98.0"
+    "score": 1725.0,
+    "endpoint": "172.111.38.114:19999",
+    "ip": "172.111.38.114"
   },
   {
     "rank": 4,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?type=ws&security=tls&sni=abibas.nl.eu.org&host=abibas.nl.eu.org&path=%2Fl33tLhx0SFASG4l9FERJ1g#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%AD",
-    "ping": 1164.2,
+    "protocol": "SS",
+    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.140:19999#🔥Join+Telegram:@Farah_VPN🟣",
+    "ping": 38.6,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1420.0,
-    "endpoint": "172.67.159.162:443",
-    "ip": "172.67.159.162"
+    "score": 1725.0,
+    "endpoint": "38.107.226.140:19999",
+    "ip": "38.107.226.140"
   },
   {
     "rank": 5,
-    "protocol": "VLESS",
-    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&sni=free.nadun.store&type=ws#vless-2183850238",
-    "ping": 971.2,
+    "protocol": "SS",
+    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.167:19999#shadowsocks-2175252794",
+    "ping": 41.7,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1400.0,
-    "endpoint": "104.16.148.244:8080",
-    "ip": "104.16.148.244"
+    "score": 1725.0,
+    "endpoint": "23.154.136.167:19999",
+    "ip": "23.154.136.167"
   }
 ]
